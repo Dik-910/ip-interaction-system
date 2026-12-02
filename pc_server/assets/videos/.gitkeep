@@ -1,0 +1,17 @@
+# 此文件用于保持assets/videos目录在Git中的存在
+# 请将对应动作的视频文件放置在此目录下
+
+# 推荐的视频文件命名：
+# - xiongda_hello.mp4      # 熊大挥手回应
+# - xionger_welcome.mp4    # 熊二欢迎回应
+# - xiongda_heart.mp4      # 熟大比心回应
+# - xionger_love.mp4       # 熊二爱心回应
+# - celebration.mp4        # 欢呼庆祝回应
+# - clap_response.mp4      # 鼓掌回应
+
+# 视频格式要求：
+# - 编码格式：H.264
+# - 容器格式：MP4
+# - 分辨率：建议 1920x1080 或 1280x720
+# - 帧率：建议 30fps
+# - 时长：建议 3-10秒

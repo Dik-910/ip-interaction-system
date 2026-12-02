@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---------- 大体积 / 未使用模型 ----------
+# 仅保留主推理模型 yolo26n-pose.om，其余 .om 请按需自行转换放置
+board_client/models/*.om
+!board_client/models/yolo26n-pose.om
+# PC 端不做 NPU 推理，models/ 目录只是开发期的拷贝
+pc_server/models/
+
+# ---------- 媒体素材 ----------
+# 互动视频与背景图体积大且版权归方特所有，不入库，按 docs 说明自行放置
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# ---------- 赛事材料 ----------
+# 命题书、技术文档、答辩 PPT 属于赛事提交物，不随代码仓库发布
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+
+# ---------- 本地工具产物 ----------
+.workbuddy/
+
+# ---------- 运行产物 ----------
+debug_frames/
+interaction.log
+*.log
+.DS_Store
+Thumbs.db
